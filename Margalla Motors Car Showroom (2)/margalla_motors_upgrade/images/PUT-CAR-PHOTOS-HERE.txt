@@ -1,0 +1,17 @@
+Save one JPG per car in this folder using EXACTLY these names.
+(The site shows a drawn animated car until the photo file exists, so nothing breaks.)
+
+Already included:
+toyota-corolla-altis.jpg, toyota-fortuner.jpg, honda-civic-rs.jpg, honda-city.jpg,
+suzuki-swift.jpg, kia-sportage.jpg, bmw-3-series.jpg, mercedes-benz-c200.jpg,
+hero.jpg, hero2.jpg, hero3.jpg
+
+STILL NEEDED (add these 4 photos of the 2026 model, taken from a Pakistani showroom / listing):
+suzuki-alto-vxl.jpg      Suzuki Alto VXL AGS 2026   -> gari.pk/new-cars/suzuki/alto/vxl-ags-upgraded/
+                                                       pakwheels.com/new-cars/suzuki/alto/2026
+hyundai-tucson.jpg       Hyundai Tucson Hybrid 2026 -> pakwheels.com/new-cars/hyundai/tucson/2026
+hyundai-elantra.jpg      Hyundai Elantra Hybrid     -> gari.pk/new-cars/hyundai/elantra/hybrid/
+kia-picanto.jpg          Kia Picanto 1.0 AT         -> pakwheels.com/new-cars/kia/picanto/1-0-at
+
+Tips: use a landscape photo (about 1280x720), keep each file under 300 KB, and use only photos
+you have permission to use (or your own showroom photos) and credit the source in your report.
